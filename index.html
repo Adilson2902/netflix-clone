@@ -1,94 +1,48 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style/main.css">
-
-    <!--responsividade-->
-    <link rel="stylesheet" href="style/responsive.css">
-
-    <!--owl css-->
-    <link rel="stylesheet" href="style/owl/owl.carousel.min.css">
-    <link rel="stylesheet" href="style/owl/owl.theme.default.min.css">
-
-    <title>NETFLIX CLONE</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de filmes e séries</title>
+  <link rel="stylesheet" href="style/main.css">
+  <link rel="stylesheet" href="style/responsive.css">
+  <script src="js/index.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h2 class="logo">NETFLIX</h2>
-            <nav>
-                <a href="#">Inicio</a>
-                <a href="#">Séries</a>
-                <a href="#">Filmes</a>
-                <a href="#">Documentários</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <div class="filme-principal">
-            <div class="container">
-                <h3 class="titulo">HOUSE OF CARDS</h3>
-                <p class="descricao">Nada pode impedir o político sem escrúpulos Frank Underwood de conquistar Washington. Assista agora a nova temporada de House of Cards que está imperdível.</p>
-                <div class="botoes">
-                    <button role="button" class="botao">
-                        <i class="fas fa-play"></i>
-                        ASSISTIR AGORA
-                    </button>
-                    <button role="button" class="botao">
-                        <i class="fas fa-info-circle"></i>
-                        MAIS INFORMAÇÕES
-                    </button>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <div class="carrosel-filmes">
-        <div class="owl-carousel owl-theme">
-                <div class="item">
-                    <img class="box-filme" src="img/mini1.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini2.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini3.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini4.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini5.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini6.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini7.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini8.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini9.jpg" alt="" srcset="">
-                </div>
-                <div class="item">
-                    <img class="box-filme" src="img/mini10.jpg" alt="" srcset="">
-                </div>
-        </div>
-    </div>
-
-
-
-    <script src="https://kit.fontawesome.com/2c36e9b7b1.js"></script>
-    <script src="js/owl/jquery.min.js"></script>
-    <script src="js/owl/owl.carousel.min.js"></script>
-    <script src="js/owl/setup.js"></script>
- 
-
- 
+  <header>
+    <strong class="logo">NETFLIX</strong>
+    <nav aria-label="Catálogo">
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#lista" id="saved-link">Minha lista (0)</a>
+    </nav>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <p class="eyebrow">Em destaque · Série</p>
+      <h1>House of Cards</h1>
+      <p>Em Washington, Frank Underwood explora os bastidores da política em busca de poder.</p>
+      <a class="primary" href="#catalogo">Explorar títulos</a>
+    </section>
+    <section id="catalogo">
+      <div class="toolbar">
+        <h2>Catálogo</h2>
+        <input id="search" type="search" aria-label="Buscar pelo título" placeholder="Buscar pelo título">
+      </div>
+      <div class="filters">
+        <button data-kind="all" aria-pressed="true">Todos</button>
+        <button data-kind="movie" aria-pressed="false">Filmes</button>
+        <button data-kind="series" aria-pressed="false">Séries</button>
+      </div>
+      <p role="status" id="result"></p>
+      <div class="shelf" id="posters"></div>
+    </section>
+    <section id="lista">
+      <h2>Minha lista</h2>
+      <p id="storage">Favoritos salvos neste navegador.</p>
+      <div id="saved"></div>
+    </section>
+  </main>
+  <footer>Projeto de estudo de interface. O catálogo não reproduz vídeos.</footer>
 </body>
 </html>
